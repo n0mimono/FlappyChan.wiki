@@ -9,5 +9,5 @@ https://github.com/keijiro/KinoBloom
 カラーコレクト（ポストエフェクト）
 https://github.com/keijiro/ColorSuite
 
-TubeCreator（無料期間中に入手）
+TubeCreator（メッシュ生成）
 https://www.assetstore.unity3d.com/en/#!/content/48776
